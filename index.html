@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flour &amp; Flowers by Pimidi — Artisanal Cakes &amp; Floral Gifting, Ratnapura</title>
+  <meta name="description" content="Handmade celebration cakes, fresh flower bouquets, and corporate savoury boxes crafted to order in Ratnapura City, Sri Lanka." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body id="top" class="min-h-screen flex flex-col">
+
+  <!-- Slim Announcement Ribbon (Peggy Porschen / Cake Factory Pattern) -->
+  <div class="bg-cocoa-deep text-ivory text-center px-4 py-2.5">
+    <p class="text-[11px] sm:text-xs tracking-[0.16em] uppercase font-normal">
+      Handmade in Ratnapura City &nbsp;·&nbsp; Pre-order 2–3 Days Ahead &nbsp;·&nbsp; WhatsApp 078 190 1094
+    </p>
+  </div>
+
+  <!-- Centered Editorial Boutique Header -->
+  <header class="sticky top-0 z-40 bg-ivory/95 backdrop-blur-sm hairline-b">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      <!-- Left Nav (Desktop) / Mobile Menu Button -->
+      <div class="flex items-center gap-6 flex-1">
+        <button id="mobile-menu-btn" type="button" aria-label="Open menu" aria-expanded="false" class="md:hidden p-2 -ml-2 text-cocoa-deep">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5M3.75 17.25h16.5" />
+          </svg>
+        </button>
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-7 text-xs tracking-[0.14em] uppercase text-cocoa-muted">
+          <a href="#occasions" class="hover:text-cocoa-deep transition-colors">Occasions</a>
+          <a href="#menu" class="hover:text-cocoa-deep transition-colors">Menu</a>
+          <a href="#quote" class="hover:text-cocoa-deep transition-colors">Custom Orders</a>
+        </nav>
+      </div>
+
+      <!-- Centered Brand Emblem & Wordmark -->
+      <a href="#top" class="flex items-center gap-3 shrink-0 group">
+        <img
+          src="assets/images/logo.png"
+          alt="Flour and Flowers by Pimidi circular floral emblem"
+          class="w-11 h-11 sm:w-12 sm:h-12 rounded-full object-cover bg-white hairline-all"
+        />
+        <div class="text-left leading-tight">
+          <span class="block font-serif text-base sm:text-lg text-cocoa-deep tracking-tight">Flour &amp; Flowers</span>
+          <span class="block text-[9px] sm:text-[10px] tracking-[0.24em] uppercase text-cocoa-soft">by Pimidi</span>
+        </div>
+      </a>
+
+      <!-- Right Nav & Inquiry Bag -->
+      <div class="flex items-center justify-end gap-6 flex-1">
+        <nav aria-label="Secondary navigation" class="hidden md:flex items-center gap-7 text-xs tracking-[0.14em] uppercase text-cocoa-muted">
+          <a href="#atelier" class="hover:text-cocoa-deep transition-colors">Our Story</a>
+          <a href="#care" class="hover:text-cocoa-deep transition-colors">Care &amp; FAQ</a>
+        </nav>
+        <button id="open-bag-btn" type="button" class="inline-flex items-center gap-2 text-xs tracking-[0.14em] uppercase text-cocoa-deep hover:text-cocoa transition-colors py-2 px-3 hairline-all bg-white/60">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5V6a3.75 3.75 0 1 0-7.5 0v4.5m11.356-1.993 1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 0 1-1.12-1.243l1.264-12A1.125 1.125 0 0 1 5.513 7.5h12.974c.576 0 1.059.435 1.119 1.007Z" />
+          </svg>
+          <span>Bag</span>
+          <span id="bag-count" class="inline-flex items-center justify-center min-w-[1.25rem] h-5 px-1 text-[11px] font-medium bg-cocoa-deep text-ivory rounded-full">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden bg-ivory hairline-t px-6 py-5 space-y-4 text-xs tracking-[0.16em] uppercase text-cocoa-deep">
+      <a href="#occasions" class="block py-1 mobile-nav-link">Occasions</a>
+      <a href="#menu" class="block py-1 mobile-nav-link">Menu</a>
+      <a href="#quote" class="block py-1 mobile-nav-link">Custom Orders</a>
+      <a href="#atelier" class="block py-1 mobile-nav-link">Our Story</a>
+      <a href="#care" class="block py-1 mobile-nav-link">Care &amp; FAQ</a>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Asymmetric 50/50 Editorial Hero (Zero SaaS Clutter) -->
+    <section class="hairline-b bg-ivory">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 min-h-[540px]">
+        <!-- Left Typography Studio Panel -->
+        <div class="lg:col-span-6 flex flex-col justify-center px-6 sm:px-10 lg:px-14 py-14 lg:py-20 order-2 lg:order-1">
+          <p class="eyebrow text-sage-dark mb-4">Ratnapura Artisanal Bakery &amp; Florist</p>
+          <h1 class="font-serif text-4xl sm:text-5xl lg:text-[3.35rem] leading-[1.12] text-cocoa-deep font-normal tracking-tight mb-6">
+            Handmade cakes, fresh blooms, <span class="italic">one effortless gift.</span>
+          </h1>
+          <p class="text-sm sm:text-[15px] leading-[1.75] text-cocoa-muted max-w-md mb-9 font-light">
+            Small-batch buttercream cakes, hand-tied seasonal bouquets, and freshly baked savoury boxes—crafted to order from Pimidi’s home kitchen in Ratnapura City.
+          </p>
+          <div class="flex flex-wrap items-center gap-5 mb-10">
+            <a href="#menu" class="inline-flex items-center justify-center px-7 py-3.5 bg-cocoa-deep text-ivory text-xs tracking-[0.16em] uppercase hover:bg-cocoa transition-colors">
+              Explore the Menu
+            </a>
+            <a href="#quote" class="inline-flex items-center gap-2 text-xs tracking-[0.15em] uppercase text-cocoa-deep border-b border-cocoa-deep/40 pb-1 hover:border-cocoa-deep transition-colors">
+              Request Custom Quote
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+          <div class="pt-6 hairline-t flex flex-wrap gap-x-6 gap-y-2 text-[11px] tracking-[0.08em] text-cocoa-muted">
+            <span>Pre-order 2–3 days ahead</span>
+            <span>·</span>
+            <span>Ratnapura City (70000)</span>
+            <span>·</span>
+            <span>Direct WhatsApp ordering</span>
+          </div>
+        </div>
+
+        <!-- Right Full-Bleed Hero Photograph -->
+        <div class="lg:col-span-6 relative bg-linen order-1 lg:order-2 min-h-[360px] lg:min-h-full overflow-hidden">
+          <img
+            src="assets/images/two-tier-rose-cake.jpg"
+            alt="Two-tier buttercream celebration cake adorned with fresh pink roses and baby's breath by Flour and Flowers by Pimidi"
+            class="w-full h-full object-cover object-center"
+          />
+          <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-cocoa-deep/65 via-cocoa-deep/20 to-transparent px-6 py-5 text-ivory flex items-end justify-between">
+            <div>
+              <p class="text-[10px] tracking-[0.18em] uppercase text-blush-light">Featured Creation</p>
+              <p class="font-serif text-base sm:text-lg">Two-Tier Pink Rose Celebration Cake</p>
+            </div>
+            <button type="button" data-quick-add="two-tier-rose-cake" class="text-[11px] tracking-[0.14em] uppercase bg-ivory/95 text-cocoa-deep px-3.5 py-2 hover:bg-white transition-colors shrink-0">
+              + Add to Bag
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shop by Occasion Strip (Lassana.com + Cake Factory Pattern) -->
+    <section id="occasions" class="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+        <div>
+          <p class="eyebrow text-sage-dark mb-2">Shop by Occasion</p>
+          <h2 class="font-serif text-2xl sm:text-3xl text-cocoa-deep font-normal">Curated for Ratnapura Celebrations</h2>
+        </div>
+        <p class="text-xs sm:text-sm text-cocoa-muted max-w-sm font-light">
+          Select an occasion below to filter the menu and start building your WhatsApp inquiry.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-7">
+        <button type="button" data-occasion-filter="flowers" data-occasion-label="Birthday" class="occasion-tile text-left group">
+          <div class="aspect-[4/5] overflow-hidden bg-linen mb-3.5">
+            <img
+              src="assets/images/cake-bouquet-combo.jpg"
+              alt="Heart-shaped birthday cake paired with a fresh seasonal flower bouquet"
+              class="w-full h-full object-cover"
+            />
+          </div>
+          <p class="eyebrow text-cocoa-soft mb-1">One-Stop Gift</p>
+          <h3 class="font-serif text-lg text-cocoa-deep group-hover:underline underline-offset-4">Cake &amp; Flower Combos</h3>
+        </button>
+
+        <button type="button" data-occasion-filter="cakes" data-occasion-label="Birthday" class="occasion-tile text-left group">
+          <div class="aspect-[4/5] overflow-hidden bg-linen mb-3.5">
+            <img
+              src="assets/images/pearl-rose-cake.jpg"
+              alt="Pearl-studded buttercream cake topped with blush pink roses"
+              class="w-full h-full object-cover"
+            />
+          </div>
+          <p class="eyebrow text-cocoa-soft mb-1">7 Designs</p>
+          <h3 class="font-serif text-lg text-cocoa-deep group-hover:underline underline-offset-4">Custom Cakes</h3>
+        </button>
+
+        <button type="button" data-occasion-filter="flowers" data-occasion-label="Anniversary / Romantic" class="occasion-tile text-left group">
+          <div class="aspect-[4/5] overflow-hidden bg-linen mb-3.5">
+            <img
+              src="assets/images/crimson-rose-bouquet.jpg"
+              alt="Red rose and gold-wrapped romantic flower bouquet"
+              class="w-full h-full object-cover"
+            />
+          </div>
+          <p class="eyebrow text-cocoa-soft mb-1">Hand-Tied Fresh</p>
+          <h3 class="font-serif text-lg text-cocoa-deep group-hover:underline underline-offset-4">Floral Bouquets</h3>
+        </button>
+
+        <button type="button" data-occasion-filter="savoury" data-occasion-label="Corporate / Office Tea" class="occasion-tile text-left group">
+          <div class="aspect-[4/5] overflow-hidden bg-linen mb-3.5">
+            <img
+              src="assets/images/office-savoury.jpg"
+              alt="Ratnapura office and party savoury box with rolls, mini pizzas, patties, and sandwiches"
+              class="w-full h-full object-cover"
+            />
+          </div>
+          <p class="eyebrow text-cocoa-soft mb-1">Meetings &amp; Events</p>
+          <h3 class="font-serif text-lg text-cocoa-deep group-hover:underline underline-offset-4">Office Savoury &amp; Brownies</h3>
+        </button>
+      </div>
+    </section>
+
+    <!-- Borderless Editorial Product Catalogue (Peggy Porschen / Ista Bake Studio Pattern) -->
+    <section id="menu" class="py-16 sm:py-20 bg-linen/55 hairline-t hairline-b">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 hairline-b pb-4">
+          <div>
+            <p class="eyebrow text-sage-dark mb-2">The Collection</p>
+            <h2 class="font-serif text-2xl sm:text-3xl text-cocoa-deep font-normal">Made-to-Order Menu</h2>
+          </div>
+
+          <!-- Minimal Hairline Category Tabs -->
+          <div role="tablist" aria-label="Menu categories" class="flex items-center gap-6 sm:gap-8 overflow-x-auto no-scrollbar text-xs tracking-[0.14em] uppercase -mb-4">
+            <button type="button" role="tab" aria-selected="true" data-cat="all" class="tab-btn whitespace-nowrap">All (15)</button>
+            <button type="button" role="tab" aria-selected="false" data-cat="cakes" class="tab-btn whitespace-nowrap">Custom Cakes (7)</button>
+            <button type="button" role="tab" aria-selected="false" data-cat="flowers" class="tab-btn whitespace-nowrap">Flowers &amp; Combos (5)</button>
+            <button type="button" role="tab" aria-selected="false" data-cat="savoury" class="tab-btn whitespace-nowrap">Savoury &amp; Brownies (3)</button>
+          </div>
+        </div>
+
+        <!-- Uniform 4:5 Editorial Grid -->
+        <div id="menu-grid" class="grid grid-cols-2 lg:grid-cols-3 gap-x-5 gap-y-11 sm:gap-x-8 sm:gap-y-14"></div>
+      </div>
+    </section>
+
+    <!-- Two-Track Ordering & WhatsApp Quote Builder (Sponge.lk + Cake Factory Pattern) -->
+    <section id="quote" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-start">
+        <!-- Left: Atelier Ordering Guide -->
+        <div class="lg:col-span-5 space-y-8">
+          <div>
+            <p class="eyebrow text-sage-dark mb-2">Bespoke &amp; Bulk Inquiries</p>
+            <h2 class="font-serif text-3xl sm:text-4xl text-cocoa-deep font-normal leading-tight mb-4">
+              Request a Custom Quote on WhatsApp
+            </h2>
+            <p class="text-sm leading-[1.8] text-cocoa-muted font-light">
+              Every cake and bouquet is made fresh to order, so pricing depends on cake weight, custom floral accents, and savoury box quantities. Build your inquiry here and send it straight to Pimidi in one tap.
+            </p>
+          </div>
+
+          <ol class="space-y-5 pt-4 hairline-t">
+            <li class="flex gap-4">
+              <span class="font-serif text-lg text-cocoa-soft w-6 shrink-0">01</span>
+              <div>
+                <h3 class="text-xs tracking-[0.14em] uppercase text-cocoa-deep font-medium mb-1">Choose Items or Describe a Theme</h3>
+                <p class="text-xs leading-relaxed text-cocoa-muted font-light">Add items from the menu above or share your preferred flavours, colours, and cake inscription.</p>
+              </div>
+            </li>
+            <li class="flex gap-4">
+              <span class="font-serif text-lg text-cocoa-soft w-6 shrink-0">02</span>
+              <div>
+                <h3 class="text-xs tracking-[0.14em] uppercase text-cocoa-deep font-medium mb-1">Confirm Date &amp; Quote via WhatsApp</h3>
+                <p class="text-xs leading-relaxed text-cocoa-muted font-light">Pimidi confirms slot availability (2–3 days notice) and shares your exact LKR quote directly on WhatsApp.</p>
+              </div>
+            </li>
+            <li class="flex gap-4">
+              <span class="font-serif text-lg text-cocoa-soft w-6 shrink-0">03</span>
+              <div>
+                <h3 class="text-xs tracking-[0.14em] uppercase text-cocoa-deep font-medium mb-1">Freshly Crafted in Ratnapura City</h3>
+                <p class="text-xs leading-relaxed text-cocoa-muted font-light">Prepared the morning of your celebration for pickup in Ratnapura City or coordinated local delivery.</p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="bg-linen p-6 hairline-all">
+            <p class="eyebrow text-cocoa-soft mb-2">Trusted by Local Teams</p>
+            <p class="text-xs leading-relaxed text-cocoa-muted font-light">
+              From family birthdays to Ratnapura corporate milestones—including custom orders for <strong class="font-medium text-cocoa-deep">Chaminda Gems</strong> and <strong class="font-medium text-cocoa-deep">Friends Life (18th Anniversary)</strong>.
+            </p>
+          </div>
+        </div>
+
+        <!-- Right: Clean Quote Form -->
+        <div class="lg:col-span-7 bg-white p-6 sm:p-10 hairline-all">
+          <div class="flex items-center justify-between gap-4 pb-5 mb-6 hairline-b">
+            <div>
+              <h3 class="font-serif text-xl text-cocoa-deep">WhatsApp Quote Builder</h3>
+              <p class="text-xs text-cocoa-muted font-light mt-0.5">Direct to +94 78 190 1094 · No account needed</p>
+            </div>
+            <span id="quote-bag-badge" class="text-[11px] tracking-[0.1em] uppercase px-3 py-1 bg-linen text-cocoa-deep">0 items selected</span>
+          </div>
+
+          <form id="quote-form" class="space-y-5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label for="q-name" class="block text-[11px] tracking-[0.14em] uppercase text-cocoa-muted mb-2">Your Name</label>
+                <input id="q-name" type="text" placeholder="e.g., Kavindi Perera" class="w-full px-3.5 py-2.5 text-sm bg-ivory/60 hairline-all text-cocoa-deep placeholder:text-cocoa-soft/70" />
+              </div>
+              <div>
+                <label for="q-occasion" class="block text-[11px] tracking-[0.14em] uppercase text-cocoa-muted mb-2">Occasion</label>
+                <select id="q-occasion" class="w-full px-3.5 py-2.5 text-sm bg-ivory/60 hairline-all text-cocoa-deep">
+                  <option value="Birthday">Birthday Celebration</option>
+                  <option value="Anniversary / Romantic">Anniversary / Romantic</option>
+                  <option value="Corporate / Office Tea">Corporate / Office Tea</option>
+                  <option value="Engagement / Bridal">Engagement / Bridal</option>
+                  <option value="Graduation / Gift">Graduation / Thank You Gift</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label for="q-date" class="block text-[11px] tracking-[0.14em] uppercase text-cocoa-muted mb-2">Event Date (2–3 Days Notice)</label>
+                <input id="q-date" type="date" class="w-full px-3.5 py-2.5 text-sm bg-ivory/60 hairline-all text-cocoa-deep" />
+              </div>
+              <div>
+                <label for="q-fulfilment" class="block text-[11px] tracking-[0.14em] uppercase text-cocoa-muted mb-2">Pickup or Delivery</label>
+                <select id="q-fulfilment" class="w-full px-3.5 py-2.5 text-sm bg-ivory/60 hairline-all text-cocoa-deep">
+                  <option value="Pickup in Ratnapura City">Pickup in Ratnapura City</option>
+                  <option value="Local Ratnapura Delivery">Local Ratnapura Delivery</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="q-notes" class="block text-[11px] tracking-[0.14em] uppercase text-cocoa-muted mb-2">Cake Size, Flavour, Inscription or Box Count</label>
+              <textarea id="q-notes" rows="3" placeholder="e.g., 1kg chocolate buttercream with pink roses, 'Happy Birthday Amma' topper, plus 1 savoury box for 15 people..." class="w-full px-3.5 py-2.5 text-sm bg-ivory/60 hairline-all text-cocoa-deep placeholder:text-cocoa-soft/70"></textarea>
+            </div>
+
+            <!-- Live Message Preview -->
+            <div class="bg-ivory p-4 hairline-all">
+              <p class="eyebrow text-cocoa-soft mb-2">Live WhatsApp Message Preview</p>
+              <pre id="whatsapp-preview" class="text-xs leading-relaxed text-cocoa-deep whitespace-pre-wrap font-sans"></pre>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-3 pt-1">
+              <button type="submit" class="flex-1 inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-cocoa-deep text-ivory text-xs tracking-[0.16em] uppercase hover:bg-cocoa transition-colors">
+                Send Quote on WhatsApp
+              </button>
+              <button id="copy-msg-btn" type="button" class="inline-flex items-center justify-center px-5 py-3.5 bg-transparent hairline-all text-cocoa-deep text-xs tracking-[0.14em] uppercase hover:bg-linen transition-colors">
+                Copy Message
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Atelier Story + Care & FAQ Split (Peggy Porschen Editorial Pattern) -->
+    <section id="atelier" class="py-16 sm:py-24 bg-linen/60 hairline-t">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+        <!-- Left: Story & Editorial 2-Photo Pair -->
+        <div class="lg:col-span-6 space-y-6">
+          <p class="eyebrow text-sage-dark">From Pimidi’s Kitchen</p>
+          <h2 class="font-serif text-3xl text-cocoa-deep font-normal leading-snug">
+            Thoughtfully handmade in Ratnapura, never mass-produced.
+          </h2>
+          <p class="text-sm leading-[1.8] text-cocoa-muted font-light">
+            Flour &amp; Flowers by Pimidi began with a simple idea: local celebrations deserve boutique-quality cakes and fresh floral bouquets without having to coordinate multiple shops. Operating from a home-based kitchen in Ratnapura City, every order is baked fresh, hand-piped, and paired with blooms on the day of your event.
+          </p>
+          <div class="grid grid-cols-2 gap-4 pt-2">
+            <div class="aspect-[4/5] overflow-hidden bg-ivory">
+              <img
+                src="assets/images/strawberry-vintage-cake.jpg"
+                alt="Fresh strawberry vintage piped buttercream cake"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div class="aspect-[4/5] overflow-hidden bg-ivory">
+              <img
+                src="assets/images/strawberry-brownies.jpg"
+                alt="Chocolate chunk brownies topped with fresh glazed strawberries"
+                class="w-full h-full object-cover"
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Lead Times, Delivery & Cake Care Accordion -->
+        <div id="care" class="lg:col-span-6 lg:pt-8">
+          <p class="eyebrow text-sage-dark mb-2">Good to Know</p>
+          <h2 class="font-serif text-2xl sm:text-3xl text-cocoa-deep font-normal mb-6">Lead Times, Care &amp; FAQ</h2>
+
+          <div id="faq-list" class="divide-y divide-cocoa/15 hairline-t hairline-b">
+            <div class="py-4">
+              <button type="button" class="faq-trigger w-full flex items-center justify-between text-left gap-4" aria-expanded="true">
+                <span class="font-serif text-base sm:text-lg text-cocoa-deep">How far in advance should I pre-order?</span>
+                <span class="faq-icon text-cocoa-soft text-xl leading-none">−</span>
+              </button>
+              <div class="faq-panel pt-3 text-xs sm:text-sm leading-relaxed text-cocoa-muted font-light">
+                Please place custom cake, bouquet combo, and savoury box orders at least <strong>2–3 days in advance</strong>. For two-tier celebration cakes or large corporate events, booking 5–7 days ahead helps secure your preferred slot.
+              </div>
+            </div>
+
+            <div class="py-4">
+              <button type="button" class="faq-trigger w-full flex items-center justify-between text-left gap-4" aria-expanded="false">
+                <span class="font-serif text-base sm:text-lg text-cocoa-deep">Do you deliver around Ratnapura City?</span>
+                <span class="faq-icon text-cocoa-soft text-xl leading-none">+</span>
+              </button>
+              <div class="faq-panel hidden pt-3 text-xs sm:text-sm leading-relaxed text-cocoa-muted font-light">
+                Yes—pickup is available directly in Ratnapura City (70000), and local delivery around Ratnapura town and nearby offices can be arranged when confirming your order on WhatsApp.
+              </div>
+            </div>
+
+            <div class="py-4">
+              <button type="button" class="faq-trigger w-full flex items-center justify-between text-left gap-4" aria-expanded="false">
+                <span class="font-serif text-base sm:text-lg text-cocoa-deep">How should I care for my buttercream cake?</span>
+                <span class="faq-icon text-cocoa-soft text-xl leading-none">+</span>
+              </button>
+              <div class="faq-panel hidden pt-3 text-xs sm:text-sm leading-relaxed text-cocoa-muted font-light">
+                Keep your cake flat on the car floor (with AC on) during transport and refrigerate it until 30–45 minutes before cutting. Remove fresh floral stems before slicing.
+              </div>
+            </div>
+
+            <div class="py-4">
+              <button type="button" class="faq-trigger w-full flex items-center justify-between text-left gap-4" aria-expanded="false">
+                <span class="font-serif text-base sm:text-lg text-cocoa-deep">Can I bundle savoury platters with brownies or a cake?</span>
+                <span class="faq-icon text-cocoa-soft text-xl leading-none">+</span>
+              </button>
+              <div class="faq-panel hidden pt-3 text-xs sm:text-sm leading-relaxed text-cocoa-muted font-light">
+                Absolutely. Add savoury boxes, strawberry brownies, and a custom cake to your Inquiry Bag to request a combined office tea or party bundle quote in one message.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Deep Cocoa Editorial Footer -->
+  <footer class="bg-cocoa-deep text-ivory/90 py-14 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-ivory/15">
+      <div class="flex items-start gap-4">
+        <img
+          src="assets/images/logo.png"
+          alt="Flour and Flowers by Pimidi logo"
+          class="w-12 h-12 rounded-full bg-white object-cover shrink-0"
+        />
+        <div>
+          <p class="font-serif text-lg text-ivory">Flour &amp; Flowers by Pimidi</p>
+          <p class="text-xs text-blush-light/80 mt-1 font-light">Cakes · Flowers · Pastries<br />Ratnapura City, 70000, Sri Lanka</p>
+        </div>
+      </div>
+
+      <div class="text-xs space-y-2 font-light">
+        <p class="eyebrow text-blush mb-3">Orders &amp; Contact</p>
+        <p>WhatsApp: <a href="https://wa.me/94781901094" target="_blank" rel="noopener" class="underline underline-offset-4 hover:text-blush">+94 78 190 1094</a></p>
+        <p>Pre-orders accepted daily (2–3 days notice)</p>
+      </div>
+
+      <div class="text-xs space-y-2 font-light">
+        <p class="eyebrow text-blush mb-3">Follow Our Kitchen</p>
+        <div class="flex flex-wrap gap-5">
+          <a href="https://www.instagram.com/flour_and_flowers_by_pimidi" target="_blank" rel="noopener" class="hover:text-blush underline underline-offset-4">Instagram</a>
+          <a href="https://www.facebook.com/profile.php?id=61573405202391" target="_blank" rel="noopener" class="hover:text-blush underline underline-offset-4">Facebook</a>
+          <a href="https://www.tiktok.com/@flour_and_flowers7" target="_blank" rel="noopener" class="hover:text-blush underline underline-offset-4">TikTok</a>
+        </div>
+      </div>
+    </div>
+    <div class="max-w-6xl mx-auto pt-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-[11px] text-ivory/60">
+      <p>© 2026 Flour &amp; Flowers by Pimidi. Handcrafted in Ratnapura City.</p>
+      <a href="#top" class="hover:text-ivory tracking-[0.14em] uppercase">Back to Top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Subtle Floating WhatsApp Quick-Chat Pill (Cake Factory Pattern) -->
+  <a
+    href="#quote"
+    aria-label="Open WhatsApp Quote Builder"
+    class="fixed bottom-5 right-5 z-30 inline-flex items-center gap-2 px-4 py-2.5 bg-cocoa-deep text-ivory text-xs tracking-[0.12em] uppercase shadow-md hover:bg-cocoa transition-colors"
+  >
+    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2Zm5.8 14.08c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.14.1-1.84-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.29-5.06-4.49-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.24.59.84 2.05.91 2.2.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.44.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.05 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.12.07.72-.17 1.4Z" />
+    </svg>
+    <span class="hidden sm:inline">WhatsApp Quote</span>
+  </a>
+
+  <!-- Slide-Over Inquiry Bag Drawer -->
+  <div id="bag-overlay" class="fixed inset-0 z-50 hidden">
+    <div id="bag-backdrop" class="absolute inset-0 bg-cocoa-deep/45 backdrop-blur-[1px]"></div>
+    <aside aria-label="Inquiry bag" class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-ivory flex flex-col shadow-2xl">
+      <div class="px-6 py-5 hairline-b flex items-center justify-between">
+        <div>
+          <p class="eyebrow text-cocoa-soft">Your Selection</p>
+          <h2 class="font-serif text-xl text-cocoa-deep">Inquiry Bag</h2>
+        </div>
+        <button id="close-bag-btn" type="button" aria-label="Close bag" class="p-2 text-cocoa-muted hover:text-cocoa-deep text-xl leading-none">×</button>
+      </div>
+      <div id="bag-items" class="flex-1 overflow-y-auto px-6 py-5 space-y-4"></div>
+      <div class="px-6 py-5 hairline-t bg-linen/70 space-y-3">
+        <p class="text-[11px] text-cocoa-muted font-light">Items in your bag are automatically included in your WhatsApp quote message.</p>
+        <button id="bag-to-quote-btn" type="button" class="w-full py-3.5 bg-cocoa-deep text-ivory text-xs tracking-[0.16em] uppercase hover:bg-cocoa transition-colors">
+          Continue to WhatsApp Quote
+        </button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Quick-View Product Modal -->
+  <div id="product-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
+    <div id="modal-backdrop" class="absolute inset-0 bg-cocoa-deep/50 backdrop-blur-[1px]"></div>
+    <div role="dialog" aria-modal="true" aria-labelledby="modal-title" class="relative z-10 bg-ivory max-w-2xl w-full grid grid-cols-1 sm:grid-cols-2 overflow-hidden hairline-all shadow-2xl">
+      <div class="aspect-[4/5] bg-linen overflow-hidden">
+        <img id="modal-img" src="" alt="" class="w-full h-full object-cover" />
+      </div>
+      <div class="p-6 sm:p-8 flex flex-col justify-between">
+        <div>
+          <div class="flex items-start justify-between gap-3 mb-3">
+            <p id="modal-tag" class="eyebrow text-sage-dark"></p>
+            <button id="close-modal-btn" type="button" aria-label="Close detail" class="text-cocoa-muted hover:text-cocoa-deep text-xl leading-none -mt-1">×</button>
+          </div>
+          <h3 id="modal-title" class="font-serif text-2xl text-cocoa-deep leading-snug mb-3"></h3>
+          <p id="modal-desc" class="text-xs sm:text-sm leading-relaxed text-cocoa-muted font-light mb-5"></p>
+          <div class="space-y-2 py-4 hairline-t hairline-b text-[11px] text-cocoa-muted">
+            <p><strong class="font-medium text-cocoa-deep">Lead Time:</strong> Pre-order 2–3 days ahead</p>
+            <p><strong class="font-medium text-cocoa-deep">Availability:</strong> Ratnapura City pickup &amp; local delivery</p>
+            <p><strong class="font-medium text-cocoa-deep">Customisation:</strong> Flavours, colours &amp; inscription on request</p>
+          </div>
+        </div>
+        <div class="pt-6 space-y-2.5">
+          <button id="modal-add-btn" type="button" class="w-full py-3 bg-cocoa-deep text-ivory text-xs tracking-[0.16em] uppercase hover:bg-cocoa transition-colors">
+            Add to Inquiry Bag
+          </button>
+          <button id="modal-quote-btn" type="button" class="w-full py-3 hairline-all text-cocoa-deep text-xs tracking-[0.14em] uppercase hover:bg-linen transition-colors">
+            Inquire Directly on WhatsApp
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Subtle Toast Notification -->
+  <div id="toast" role="status" aria-live="polite" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-5 py-2.5 bg-cocoa-deep text-ivory text-xs tracking-[0.08em] opacity-0 pointer-events-none transition-opacity duration-200"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
