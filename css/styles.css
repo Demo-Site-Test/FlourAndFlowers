@@ -1,0 +1,78 @@
+/* Flour & Flowers by Pimidi — Custom Styles */
+
+:root {
+  --bg-canvas: #FAF5F0;
+  --bg-linen: #F3EAE3;
+  --ink-primary: #432720;
+  --ink-body: #5E3A31;
+  --ink-muted: #7B5A50;
+  --accent-blush: #E4B7B2;
+  --accent-sage: #8A9075;
+  --hairline: rgba(94, 58, 49, 0.14);
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--ink-body);
+  font-family: 'Poppins', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.hairline-b { border-bottom: 1px solid var(--hairline); }
+.hairline-t { border-top: 1px solid var(--hairline); }
+.hairline-all { border: 1px solid var(--hairline); }
+
+.eyebrow {
+  font-size: 0.6875rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+.product-photo img {
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.product-card:hover .product-photo img {
+  transform: scale(1.035);
+}
+
+.occasion-tile img {
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.occasion-tile:hover img {
+  transform: scale(1.04);
+}
+
+.tab-btn {
+  position: relative;
+  padding-bottom: 0.65rem;
+  color: var(--ink-muted);
+  transition: color 0.2s ease;
+}
+.tab-btn::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 1.5px;
+  background-color: var(--ink-primary);
+  transform: scaleX(0);
+  transition: transform 0.25s ease;
+}
+.tab-btn[aria-selected="true"] {
+  color: var(--ink-primary);
+  font-weight: 500;
+}
+.tab-btn[aria-selected="true"]::after {
+  transform: scaleX(1);
+}
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline: 2px solid #5E3A31;
+  outline-offset: 2px;
+}
+  
